@@ -1,0 +1,94 @@
+:root{
+  --main-background-color:#1ABC9C;
+}
+a{
+  text-decoration: none;
+}
+.active{
+  border: solid 2px var(--main-background-color);
+  background-color: var(--main-background-color);
+  padding: 10px;
+  border-radius: 10px;
+}
+.home{
+  background-color: var(--main-background-color);
+}
+.h2-about{
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+}
+.p-about{
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+}
+.bg-nav , .bg-port {
+  background-color: #2c3e50;
+}
+.text-port{
+  color:#2c3e50 ;
+}
+.text-nav{
+  color: white;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 32px;
+}
+.text-list{
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 700;
+}
+.bg-footer{
+  background-color: #080B0E;
+}
+.icon-content{
+  border: 1px solid white;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.cursor-pointer {
+   cursor: pointer; 
+  }
+  .transition { 
+    transition: opacity 0.4s ease; 
+  }
+  .opacity-0 { 
+    opacity: 0; 
+  }
+  .hover-opacity-100:hover {
+     opacity: 1 !important; 
+    }
+  .z-9999 {
+     z-index: 9999; 
+    }
+    .z-9999999{
+      z-index: 9999999;
+    }
+.form-control{
+  border: none;
+}
+.form-control:focus{
+  border-bottom: 2px solid var(--main-background-color);
+  box-shadow: none;
+}
+.btn-contact{
+  background-color: var(--main-background-color);
+  border: var(--main-background-color);
+  padding: 10px;
+  border-radius: 10px;
+}
+#footer{
+  background-color: #2C3E50;
+}
+.active{
+  border: solid 2px var(--main-background-color);
+  background-color: var(--main-background-color);
+  padding: 10px;
+  border-radius: 10px;
+}
